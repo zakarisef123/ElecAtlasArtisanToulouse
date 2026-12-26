@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xn--lectricien-haute-garonne-9ec.atlas-artisans.com/sitemap.xml
